@@ -161,52 +161,7 @@ img {
     transform-origin: center;
 }
 
-/* ========== RESPONSIVE DESIGN ========== */
-@media (max-width: 768px) {
-    .nav-toggle {
-        display: flex;
-    }
-    
-    .nav-menu {
-        position: fixed;
-        left: -100%;
-        top: 85px;
-        flex-direction: column;
-        background: var(--dark-color);
-        width: 100%;
-        text-align: center;
-        transition: 0.4s ease-in-out;
-        padding: 40px 0;
-        gap: 0;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-        height: calc(100vh - 85px);
-        overflow-y: auto;
-    }
-    
-    .nav-menu.active {
-        left: 0;
-    }
-    
-    .nav-menu li {
-        padding: 15px 0;
-        width: 100%;
-        border-bottom: 1px solid rgba(255,255,255,0.1);
-    }
-    
-    .nav-menu a {
-        display: block;
-        width: 100%;
-        font-size: 1.1rem;
-        padding: 12px 20px;
-    }
 
-    .nav-menu .btn-contact {
-        margin: 20px auto;
-        width: 80%;
-        text-align: center;
-    }
-    
-}
 
 /* ========== ENHANCED HERO SECTION ========== */
 .hero {
@@ -825,6 +780,7 @@ section {
     }
 }
 
+/* ========== RESPONSIVE DESIGN ========== */
 @media (max-width: 768px) {
     .nav-toggle {
         display: flex;
@@ -838,10 +794,12 @@ section {
         background: var(--dark-color);
         width: 100%;
         text-align: center;
-        transition: 0.4s;
+        transition: 0.4s ease-in-out;
         padding: 40px 0;
         gap: 0;
         box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        height: calc(100vh - 85px);
+        overflow-y: auto;
     }
     
     .nav-menu.active {
@@ -849,57 +807,24 @@ section {
     }
     
     .nav-menu li {
-        padding: 18px 0;
+        padding: 15px 0;
         width: 100%;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
     }
     
     .nav-menu a {
         display: block;
         width: 100%;
         font-size: 1.1rem;
+        padding: 12px 20px;
+    }
+
+    .nav-menu .btn-contact {
+        margin: 20px auto;
+        width: 80%;
+        text-align: center;
     }
     
-    .hero {
-        height: 85vh;
-    }
-    
-    .hero-title {
-        font-size: 2.8rem;
-    }
-    
-    .hero-subtitle {
-        font-size: 1.3rem;
-    }
-    
-    .hero-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-    
-    .info-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-    
-    .section-header h2 {
-        font-size: 2.2rem;
-    }
-    
-    .section-header p {
-        font-size: 1.1rem;
-    }
-    
-    section {
-        padding: 70px 0;
-    }
-    
-    .cta h2 {
-        font-size: 2.2rem;
-    }
-    
-    .cta p {
-        font-size: 1.2rem;
-    }
 }
 
 @media (max-width: 480px) {
